@@ -1,4 +1,4 @@
-```markdown
+
 # VR HW3｜Unity VR ↔ Arduino UNO
 
 本作業使用 Windows 上的 Unity 6.3 LTS 與 Arduino UNO，透過 USB Serial（9600 baud）進行雙向通訊。
@@ -20,4 +20,3 @@
 3. 在 Unity 使用 Windows 平台與 `.NET Framework`，開啟 `VR3` 場景。確認 `VR3Serial` 的 **Port Name** 與 Windows 裝置管理員顯示的 COM 埠一致。
 4. 在 `VR3Serial` 元件中，將 **Status Text** 綁定到 `UNO Status Text`，將 **Pot Needle** 綁定到黃色指針。面板上的 ON／OFF 按鈕分別呼叫 `LedOn()` 和 `LedOff()`。
 5. 按 **Play**，再按歡迎面板上的 **OK**。轉動可變電阻，確認 VR 指針跟著轉動。按 ON／OFF，確認 UNO 的內建 LED 亮滅，並查看面板上的狀態回報。
-```
